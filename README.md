@@ -209,6 +209,7 @@ Graphics - Ray/Path Tracing
 - [Radiometry, part 1: I got it backwards](https://momentsingraphics.de/Radiometry1Backwards.html)
 - [Uniform Sampling of Surfaces by Casting Rays](https://www.arxiv.org/pdf/2506.05268)
 - [Spatial hashing for raytraced ambient occlusion](https://interplayoflight.wordpress.com/2025/11/23/spatial-hashing-for-raytraced-ambient-occlusion/)
+- [Realtime Raytracing in Bevy 0.20](https://jms55.github.io/posts/2026-09-18-solari-bevy-0-20/)
 
 Graphics - Ray/Path Tracing - ReSTIR
 - [ReSTIR GI for Specular Bounces](http://www.zyanidelab.com/restir-gi-for-specular-bounces/)
@@ -464,6 +465,7 @@ Math - Geometry
 - [Improvements to the Separating Axis Test](https://cairno.substack.com/p/improvements-to-the-separating-axis)
 - [Geometric Tools](https://www.geometrictools.com/Documentation/Documentation.html)
 - [Simple Method for Distance to Ellipse](https://blog.chatfield.io/simple-method-for-distance-to-ellipse/)
+- [Algorithms for Generalized Signed Distance and Winding Numbers](https://www.youtube.com/watch?v=HXML_9uVi0A)
 
 Math - Cryptography
 - [Elliptic Curve Cryptography](http://blog.wesleyac.com/posts/elliptic-curves)
@@ -647,6 +649,9 @@ CS - Concurrency
 - [What every systems programmer should know about concurrency](https://assets.bitbashing.io/papers/concurrency-primer.pdf)
 - [Lock-Free Locks Revisited](https://arxiv.org/pdf/2201.00813)
 - [A Concurrency Cost Hierarchy](https://travisdowns.github.io/blog/2020/07/06/concurrency-costs.html)
+- [Abolish Lock Poisoning](https://lucumr.pocoo.org/2026/11/25/poisoning/)
+- [In defense of lock poisoning in Rust](https://sunshowers.io/posts/on-poisoning/)
+- [RSEQ: Restartable Sequences](https://blog.linuxplumbersconf.org/2013/ocw/system/presentations/1695/original/LPC%20-%20PerCpu%20Atomics.pdf)
 
 Machine Learning
 - [Visualizing MNIST](http://colah.github.io/posts/2014-10-Visualizing-MNIST/)
@@ -867,6 +872,7 @@ Languages - Compilers
 - [Compiling Pattern Matching](https://compiler.club/compiling-pattern-matching/)
 - [Typechecker Zoo](https://sdiehl.github.io/typechecker-zoo/)
 - [Formally Verifying Peephole Optimisations In Lean](https://l-m.dev/cs/formally-verifying-peephole-optimisations-in-lean/)
+- [The acyclic e-graph: Cranelift's mid-end optimizer](https://cfallin.org/blog/2026/04/09/aegraph/)
 
 Languages - Rust
 - [Embedded Rust Setup Assignment](https://web.stanford.edu/class/cs140e/assignments/0-blinky/)
@@ -1190,6 +1196,7 @@ Networking
 - [Why databases use ordered indexes but programming uses hash tables](https://www.evanjones.ca/ordered-vs-unordered-indexes.html)
 - [Netflix: What Happens When You Press Play?](http://highscalability.com/blog/2017/12/11/netflix-what-happens-when-you-press-play.html)
 - [Serving Netflix Video Traffic at 400Gb/s and Beyond](http://nabstreamingsummit.com/wp-content/uploads/2022/05/2022-Streaming-Summit-Netflix.pdf)
+- [The unlikely story of Teardown Multiplayer](https://blog.voxagon.se/2026/03/13/teardown-multiplayer.html)
 
 Technical History &amp; Stories
 - [The 640K Barrier](http://www.filfre.net/2017/04/the-640-k-barrier/#rf1-2788)
